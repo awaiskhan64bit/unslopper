@@ -1,0 +1,12 @@
+name: unslopper
+version: 1.0.0
+author: Awais Khan
+license: MIT
+description: Removes the AI-generated look from a UI and proves it with before/after screenshots and a scorecard.
+entry: SKILL.md
+homepage: https://github.com/awaiskhan64bit/unslopper
+tags:
+  - ui
+  - design
+  - polish
+  - redesign
