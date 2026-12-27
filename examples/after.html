@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<title>After: unslopped</title>
+<style>
+  *{margin:0;box-sizing:border-box}
+  body{background:#f6f1e7;color:#1d2420;font-family:Georgia,serif;min-height:100vh}
+  header{display:flex;justify-content:space-between;align-items:center;padding:20px 40px;border-bottom:1px solid #1d24201f;font-family:system-ui,sans-serif}
+  .brand{font-weight:600;letter-spacing:.2px}
+  .brand span{color:#b4551f}
+  nav{color:#5c665f;font-size:14px;display:flex;gap:24px;align-items:center}
+  .book{background:#173f2c;color:#f6f1e7;border:0;padding:10px 18px;border-radius:8px;font-size:14px;font-weight:500}
+  main{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;padding:56px 40px;max-width:1100px;margin:0 auto;align-items:start}
+  .eyebrow{font-family:system-ui,sans-serif;color:#b4551f;font-size:13px;font-weight:600;margin-bottom:16px}
+  h1{font-size:54px;line-height:1.05;font-weight:500}
+  h1 em{color:#173f2c}
+  .sub{font-family:system-ui,sans-serif;color:#5c665f;font-size:16px;line-height:1.6;margin:20px 0 28px;max-width:440px}
+  .cta{background:#b4551f;color:#fff;border:0;padding:14px 26px;border-radius:8px;font-size:15px;font-weight:500;font-family:system-ui,sans-serif}
+  .note{font-family:system-ui,sans-serif;color:#8a938c;font-size:13px;margin-top:12px}
+  .board{background:#173f2c;color:#f6f1e7;border-radius:16px;padding:28px}
+  .board h2{font-size:20px;font-weight:500;margin-bottom:4px}
+  .board .where{font-family:system-ui,sans-serif;color:#b9c8bc;font-size:13px;margin-bottom:20px}
+  .row{display:flex;justify-content:space-between;align-items:baseline;padding:13px 0;border-top:1px solid #f6f1e724;font-family:system-ui,sans-serif}
+  .row b{font-weight:500}
+  .row small{display:block;color:#b9c8bc;margin-top:2px}
+  .price{font-variant-numeric:tabular-nums;color:#e8a04c;font-weight:600}
+  .board .foot{font-family:system-ui,sans-serif;color:#b9c8bc;font-size:13px;margin-top:18px}
+</style></head><body>
+  <header>
+    <div class="brand">Kings Cut <span>Barbers</span></div>
+    <nav><span>Prices</span><span>Barbers</span><span>Find us</span><button class="book">Book a chair</button></nav>
+  </header>
+  <main>
+    <section>
+      <div class="eyebrow">Walk-ins welcome, Moss Side</div>
+      <h1>A proper cut, booked in <em>ten seconds.</em></h1>
+      <p class="sub">Prices up front, chairs by name, directions on the page. Book at midnight, sit down on time.</p>
+      <button class="cta">Book a chair</button>
+      <div class="note">Free mockup concept. Demo prices.</div>
+    </section>
+    <section class="board">
+      <h2>Price board</h2>
+      <div class="where">Open Mon to Sat, 9:15 to 18:00</div>
+      <div class="row"><div><b>Skin fade</b><small>45 minutes, with Marcus</small></div><span class="price">£18</span></div>
+      <div class="row"><div><b>Scissor cut</b><small>40 minutes, with Dev</small></div><span class="price">£16</span></div>
+      <div class="row"><div><b>Beard trim</b><small>20 minutes, hot towel finish</small></div><span class="price">£10</span></div>
+      <div class="row"><div><b>Kids cut</b><small>Under 12, Saturdays</small></div><span class="price">£12</span></div>
+      <div class="foot">Tap a price to book that chair.</div>
+    </section>
+  </main>
+</body></html>
